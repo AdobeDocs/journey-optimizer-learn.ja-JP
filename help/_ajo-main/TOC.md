@@ -3,9 +3,9 @@ user-guide-title: Journey Optimizer チュートリアル
 user-guide-breadcrumb: Journey Optimizer Learn
 user-guide-description: これらは、Journey Optimizer のチュートリアルです。
 auto-video-transcripts: true
-source-git-commit: 71ab3fccd68cf11ccc392533220ce455e302fb66
+source-git-commit: bd7ef4d89a72dcea0cb04a8518bb68bb78980e2c
 workflow-type: tm+mt
-source-wordcount: '1605'
+source-wordcount: '1601'
 ht-degree: 99%
 ---
 
@@ -14,7 +14,6 @@ ht-degree: 99%
 + [Journey Optimizer チュートリアル](/help/_ajo-main/overview.md)
 + Journey Optimizer の概要 {#introduction-to-journey-optimizer}
   + [Journey Optimizer - 概要](/help/introduction/journey-optimizer-overview.md)
-  + {hide-from-toc}[Journey Optimizer の概要](/help/introduction/introduction.md)
   + [主な機能](/help/introduction/key-capabilities.md)
   + [役割とユーザーインターフェイス](/help/introduction/roles-and-the-user-interface-feature-video.md)
   + {hide-from-toc}[アーキテクチャ](/help/introduction/architecture.md)
