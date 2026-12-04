@@ -1,12 +1,11 @@
 ---
 title: 演習3 - ランキング方法と選択戦略を作成する
-description: パーソナライズされたAI最適化モデルとルールベースのランキング式を作成し、オファー収集、適格性ルール、ランキング方法を再利用可能な選択戦略に組み立てます。
-feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration:
-last-substantial-update: 2026-11-20
+description: AI最適化モデルとランキング式を作成し、オファー、適格性ルール、ランキングを再利用可能な選択戦略にまとめます。
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 459
+last-substantial-update: 2026-12-04
 jira: KT-23210
 index: false
 recommendations: noCatalog, noDisplay
@@ -34,9 +33,9 @@ level_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 02a0931f8d9ae06241d6f78cee47c61ba70bd2bb
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '72'
+source-wordcount: '65'
 ht-degree: 0%
 ---
 
@@ -44,4 +43,4 @@ ht-degree: 0%
 
 パーソナライズされたAI最適化モデルとルールベースのランキング式を作成し、オファー収集、適格性ルール、ランキング方法を再利用可能な選択戦略に組み立てます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508718/?captions=jpn&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)

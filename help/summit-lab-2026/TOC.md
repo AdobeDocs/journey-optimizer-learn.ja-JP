@@ -1,8 +1,9 @@
 ---
 user-guide-title: ADOBE JOURNEY OPTIMIZERのAIを活用した意思決定
 user-guide-description: このラボでは、Adobe Journey Optimizerを使用して意思決定システムを構築する方法について説明します。 財務プロファイルとリアルタイムのアクションを考慮して、顧客ごとに最も適切な商品オファーを特定するロジックを設定し、web バナーとSMSを通じて一貫性のある方法で展開できます。
-role: User
-level: Beginner,Intermediate
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
 breadcrumb-title: aiを活用したweb体験の意思決定
 breadcrumb-url: /docs/journey-optimizer-learn/summit-labs/ai-powered-decisioning-for-web-experiences/introduction
 auto-video-transcripts: true
@@ -21,16 +22,15 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 690bace76fc718e0892ed4bf54a15b0ff6b4d2ac
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '116'
+source-wordcount: '111'
 ht-degree: 0%
 ---
 
 # web エクスペリエンス向けAIを活用した意思決定 {#ai-powered-decisioning-for-web-experiences}
 
 + [はじめに](/help/summit-lab-2026/introduction.md)
-+ [ラボ環境の設定](/help/summit-lab-2026/set-up-the-lab-environment.md)
 + [演習1 - カスタマージャーニーを体験する](/help/summit-lab-2026/exercise-1-experience-the-customer-journey.md)
 + [レクチャー1：エクスペリエンス決定の仕組み](/help/summit-lab-2026/lecture-1-how-experience-decisioning-works.md)
 + [演習2 – 内部で – オファー、コレクション、決定ルール](/help/summit-lab-2026/exercise-2-under-the-hood.md)
