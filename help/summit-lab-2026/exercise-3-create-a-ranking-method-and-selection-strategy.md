@@ -43,4 +43,4 @@ ht-degree: 0%
 
 パーソナライズされたAI最適化モデルとルールベースのランキング式を作成し、オファー収集、適格性ルール、ランキング方法を再利用可能な選択戦略に組み立てます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508718/?captions=jpn&learn=on&enablevpops)
