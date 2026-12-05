@@ -1,11 +1,11 @@
 ---
-title: ADOBE JOURNEY OPTIMIZERのweb エクスペリエンスに対するAIを活用した決定 – 概要
-description: Adobe Journey Optimizerを使用して意思決定システムを構築する方法について説明します。 財務プロファイルとリアルタイムのアクションを考慮しながら、顧客ごとに最も適切な商品オファーを特定するロジックを設定し、web バナーとSMSを通じて一貫性のある方法で展開できます。
+title: Adobe Journey Optimizer web decisioning – 概要
+description: Adobe Journey Optimizerで意思決定ワークフローを構築し、パーソナライズされた商品オファーを選択して、web バナーやSMSを通じて配信する方法を説明します。
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Tutorial
-duration: 168
+duration: 169
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21181
 autotag-review: '2026-05-12T17:43:19.265Z'
@@ -34,9 +34,9 @@ level_v2:
 topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
     internal-label: Web experience
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '135'
+source-wordcount: '161'
 ht-degree: 0%
 ---
 
@@ -48,4 +48,8 @@ ht-degree: 0%
 
 >[!VIDEO](https://video.tv.adobe.com/v/3489059/?captions=jpn&learn=on&enablevpops)
 
-ワークブック [ここ](https://adobelabs.dev/developers/l610/)を表示します。
+Summit ラボワークブック [ここ](https://adobelabs.dev/events/summit26/developers/l610/)を表示します。
+
+>[!NOTE]
+>
+>このチュートリアルで使用するラボ環境は、ライブ Summit セッション中にのみ使用できました。 Summit Lab ワークブックを参照して、ワークフローを理解します。 自分の環境で全ステップを再現することはできないかもしれません。
