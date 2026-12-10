@@ -28,7 +28,7 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: dc29219ecc60b914f89ab5f7f8a67b67dfcd491a
 workflow-type: tm+mt
 source-wordcount: '3810'
 ht-degree: 36%
@@ -358,7 +358,7 @@ CARDS
 
 ### SMS／MMS／RCS
 
-標準プロバイダー（Twilio、SynchまたはInfobip）を使用するか、カスタム SMS プロバイダーを使用して&#x200B;**SMS/MMS/RCS チャネル**&#x200B;を設定します。
+標準プロバイダー（Twilio、SinchまたはInfobip）を使用するか、カスタム SMS プロバイダーを使用して&#x200B;**SMS/MMS/RCS チャネル**&#x200B;を設定します。
 
 <!--
 CARDS
@@ -458,7 +458,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="https://experienceleague.adobe.com/ja/docs/journey-optimizer-learn/tutorials/configuration/channel-configuration/sms-mms-channel/set-up-rcs" target="_blank" rel="referrer" title="Journey Optimizer での RCS の設定">Journey Optimizer での RCS の設定</a>
                     </p>
-                    <p class="is-size-6">カスタム SMS プロバイダーを使用して、ブランド化されたインタラクティブな RCS メッセージを Adobe Journey Optimizer で設定および送信する方法について説明します。 このチュートリアルでは、ネイティブメッセージアプリ内で、API 資格情報、Webhook、チャネル設定を指定し、リッチでパーソナライズされたメッセージエクスペリエンスを提供するジャーニーを作成するすべての手順について説明します。</p>
+                    <p class="is-size-6">カスタム SMS プロバイダーを使用して、ブランド化されたインタラクティブな RCS メッセージを Adobe Journey Optimizer で設定および送信する方法について説明します。 このチュートリアルでは、API 資格情報、Webhook、チャネル設定を指定してから、リッチでパーソナライズされたメッセージエクスペリエンスを提供するジャーニーを作成する手順を、ネイティブメッセージアプリ内で行う方法について、順を追って説明します。</p>
                 </div>
                 <a href="https://experienceleague.adobe.com/ja/docs/journey-optimizer-learn/tutorials/configuration/channel-configuration/sms-mms-channel/set-up-rcs" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">視聴</span>
