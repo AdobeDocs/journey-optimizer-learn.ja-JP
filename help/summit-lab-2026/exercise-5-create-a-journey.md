@@ -36,4 +36,4 @@ ht-degree: 0%
 
 この演習では、SMS オファー配信の動作トリガージャーニーで選択戦略を再利用します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509233/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509235/?captions=jpn&learn=on&enablevpops)
