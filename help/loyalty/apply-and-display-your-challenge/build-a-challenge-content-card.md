@@ -36,4 +36,4 @@ ht-degree: 100%
 
 事前定義済みのテンプレート、画像、ボタン、アプリ設定を使用して、アプリでロイヤルティの課題を促進し、参加者の進行状況を表示する課題コンテンツカードを作成する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496529/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496530/?captions=jpn&learn=on&enablevpops)

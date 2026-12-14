@@ -41,4 +41,4 @@ ht-degree: 100%
 
 カスタムアクションを使用して課題データを取得し、各メンバーの課題の進行状況と報酬に基づいて、コンテンツカードやコードベースのエクスペリエンスを動的にパーソナライズする方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3503375/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3503385/?captions=jpn&learn=on&enablevpops)

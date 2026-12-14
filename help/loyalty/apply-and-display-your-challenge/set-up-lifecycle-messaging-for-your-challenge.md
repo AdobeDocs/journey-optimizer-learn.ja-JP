@@ -34,4 +34,4 @@ ht-degree: 100%
 
 招待やエンゲージメントメッセージから完了および報酬の通知まで、ロイヤルティの課題の各ステージにおけるマルチチャネルメッセージングを設定する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3497455/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497456/?captions=jpn&learn=on&enablevpops)

@@ -34,4 +34,4 @@ ht-degree: 100%
 
 適切な課題タイプの選択、オーディエンスとスケジュールの設定、参加ルールの定義、進捗状況のトラッキングや報酬付与の制御を行い、ロイヤルティの課題を設定する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496471/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496472/?captions=jpn&learn=on&enablevpops)

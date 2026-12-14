@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Adobe Journey Optimizer Loyalty を使用して、AI を活用したインサイト、アダプティブゲーミフィケーション、統合顧客プロファイルにより、ロイヤルティデータをパーソナライズされたエクスペリエンスに変換し、エンゲージメントとロイヤルティの成果を促進する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496452/?captions=jpn&learn=on&enablevpops)

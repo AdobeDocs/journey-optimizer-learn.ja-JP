@@ -32,4 +32,4 @@ ht-degree: 100%
 
 グローバル設定、レポート、報酬、イベントマッピング、製品在庫、除外など、ロイヤルティの課題をサポートする設定オプションをご確認ください。設定ガイダンスの詳細については、報酬プロバイダーとイベントマッピングに関する専用の動画をご覧ください。
 
->[!VIDEO](https://video.tv.adobe.com/v/3504405/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3504415/?captions=jpn&learn=on&enablevpops)

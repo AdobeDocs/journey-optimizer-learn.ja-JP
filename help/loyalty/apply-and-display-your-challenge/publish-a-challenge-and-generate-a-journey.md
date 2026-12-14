@@ -37,4 +37,4 @@ ht-degree: 100%
 
 課題を公開してジャーニーを自動生成する方法を説明します。課題のコミュニケーションがジャーニーオーケストレーションにどのように変換されるかを確認し、生成されたジャーニー構造をレビューして、追加の条件、決定、または最適化ロジックでカスタマイズします。
 
->[!VIDEO](https://video.tv.adobe.com/v/3498577/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3498578/?captions=jpn&learn=on&enablevpops)

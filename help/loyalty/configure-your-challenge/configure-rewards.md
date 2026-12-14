@@ -34,4 +34,4 @@ ht-degree: 100%
 
 報酬タイプを選択し、配信方法を定義して、主要なマイルストーンまたは課題完了時に参加者へ報酬を付与することで、課題の報酬を設定する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496481/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496482/?captions=jpn&learn=on&enablevpops)

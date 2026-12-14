@@ -39,4 +39,4 @@ ht-degree: 100%
 
 CX Enterprise Coworker で平易な言葉のプロンプトを使用して、ロイヤルティの課題を作成、設定、ローンチできます。この動画では、オーディエンス、報酬、スケジュールの設定、ジャーニー設定の自動化、および課題のインサイトの確認方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496528/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496539/?captions=jpn&learn=on&enablevpops)

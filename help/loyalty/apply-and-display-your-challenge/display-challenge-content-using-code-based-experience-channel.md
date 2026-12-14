@@ -34,4 +34,4 @@ ht-degree: 100%
 
 コードベースのエクスペリエンスを活用し、HTML または JSON を使用してアプリ内で課題のチャレンジを促進し、チャレンジの進捗状況を表示して、パーソナライズされたコンテンツを配信する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3497465/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497466/?captions=jpn&learn=on&enablevpops)

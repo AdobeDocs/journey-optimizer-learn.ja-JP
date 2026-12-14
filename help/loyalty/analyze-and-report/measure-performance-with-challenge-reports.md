@@ -34,4 +34,4 @@ ht-degree: 100%
 
 課題レポートとダッシュボードを使用して、ロイヤルティプログラムの参加状況、完了率、収益を測定します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3497534/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497560/?captions=jpn&learn=on&enablevpops)

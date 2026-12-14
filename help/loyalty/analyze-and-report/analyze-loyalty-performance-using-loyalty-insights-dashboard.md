@@ -26,4 +26,4 @@ ht-degree: 100%
 
 ロイヤルティインサイトダッシュボードをご覧ください。AI が生成したインサイトが重要な変化を明らかにし、KPI 別に調査結果の優先順位を付けます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3502413/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3502423/?captions=jpn&learn=on&enablevpops)

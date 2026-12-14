@@ -33,4 +33,4 @@ ht-degree: 100%
 
 Adobe Journey Optimizer の操作方法、4 つの主なユーザーロールの理解、自身のロールに関連するツールと設定の見つけ方について説明します。最初のユースケースを作成する前に、組織、サンドボックス、権限がどのようにワークスペースを形成するかをご確認ください。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508506?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508508?captions=jpn&learn=on){transcript=true}

@@ -34,4 +34,4 @@ ht-degree: 100%
 
 購入、支出、カスタムイベントのアクティビティを使用して、実施要件ルール、除外、再利用可能なタスクテンプレートを含むロイヤルティの課題タスクを作成および設定する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496442/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496443/?captions=jpn&learn=on&enablevpops)

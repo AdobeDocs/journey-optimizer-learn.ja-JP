@@ -34,4 +34,4 @@ ht-degree: 100%
 
 サンプルのロイヤルティプロファイルとイベントデータを Adobe Experience Platform に送信し、データセットと統合顧客プロファイルに表示されることを確認してから、データセットを選択し、ロイヤルティパフォーマンス設定で KPI を優先する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3504119/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504121/?captions=jpn&learn=on)

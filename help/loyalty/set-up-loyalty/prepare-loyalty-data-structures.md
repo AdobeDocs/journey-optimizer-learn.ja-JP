@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Adobe Experience Platform でロイヤルティメンバーおよびイベントデータを受信するために必要な XDM スキーマとプロファイル対応データセットを設定する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3504120/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504139/?captions=jpn&learn=on)
