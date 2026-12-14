@@ -1,6 +1,6 @@
 ---
 title: ロイヤルティデータの検証とパフォーマンスレポートの設定
-description: ロイヤルティプロファイルとイベントデータの取り込みをテストする方法、データセットと統合顧客プロファイルを検証する方法、ロイヤルティパフォーマンス設定を設定する方法について説明します。
+description: ロイヤルティプロファイルとイベントデータの取り込みをテストし、データセットと統合顧客プロファイルを検証し、ロイヤルティパフォーマンス設定を構成する方法について説明します。
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: c6d18e0a5cc1f80affb52852be6d7fcc6c832fe1
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # ロイヤルティデータの検証とパフォーマンスレポートの設定
 
-サンプルのロイヤルティプロファイルとイベントデータをAdobe Experience Platformに送信し、データセットと統合顧客プロファイルに表示されることを確認してから、データセットを選択し、ロイヤルティパフォーマンス設定でKPIを優先する方法を説明します。
+サンプルのロイヤルティプロファイルとイベントデータを Adobe Experience Platform に送信し、データセットと統合顧客プロファイルに表示されることを確認してから、データセットを選択し、ロイヤルティパフォーマンス設定で KPI を優先する方法について説明します。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504121/?captions=jpn&learn=on)

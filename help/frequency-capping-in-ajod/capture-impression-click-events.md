@@ -1,6 +1,6 @@
 ---
-title: インプレッションとインタラクションイベントのキャプチャ
-description: インプレッションやインタラクションイベントを取得し、Journey Optimizerでレポート用のデータを準備できます。
+title: インプレッションとインタラクションイベントをキャプチャする
+description: インプレッションおよびインタラクションイベントをキャプチャし、Journey Optimizer 内でレポート用にデータを準備します。
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,47 +25,47 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '472'
-ht-degree: 12%
+ht-degree: 100%
 ---
-# インプレッションとインタラクションイベントのキャプチャ
+# インプレッションとインタラクションイベントをキャプチャする
 
-AJO decisioningからオファーのインプレッション数とクリック数に関するレポートを有効にするには、次のコンポーネントを設定する必要があります。
+AJO の決定によるオファーのインプレッションとクリックに関するレポートを有効にするには、次のコンポーネントを設定する必要があります。
 >[!NOTE]
 >
-> これらの前提条件は、以前の[&#x200B; チュートリアル &#x200B;](https://experienceleague.adobe.com/ja/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/create-schema-and-dataset)の「スキーマとデータセットを作成」セクションで既に完了していました
+> これらの前提条件は、[前回のチュートリアル](https://experienceleague.adobe.com/ja/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/create-schema-and-dataset)の「スキーマとデータセットの作成」セクションで既に完了しています。
 
-## &#x200B;1. Adobe Experience Platformのデータセット（AEP）
+## &#x200B;1. Adobe Experience Platform（AEP）のデータセット
 
 - **XDM ExperienceEvent** スキーマに基づくデータセット。
 
-スキーマには、ページ URL、リファラーなどを取得する`Web Details` フィールドグループが含まれている必要があります。
+スキーマには、ページ URL、リファラーなどを取得する `Web Details` フィールドグループが含まれている必要があります。
 
-## &#x200B;2. データストリーム設定
+## &#x200B;2. データストリームの設定
 
-- **データストリーム**&#x200B;をAdobe Experience Platformに作成する必要があります。
-- すべてのWeb SDK イベントが適切な宛先に正しく取り込まれるようにするには、このデータストリームを上記で設定したデータセットにリンクする必要があります。
+- Adobe Experience Platform で&#x200B;**データストリーム**&#x200B;を作成する必要があります。
+- すべての Web SDK イベントが適切な宛先に正しく取り込まれるようにするには、このデータストリームを上記で設定したデータセットにリンクする必要があります。
 
-## &#x200B;3. Adobe Experience Platform Tags プロパティ
+## &#x200B;3. Adobe Experience Platform タグのプロパティ
 
-- AEP Web SDK拡張機能は、前の手順で作成したデータストリームを使用するように設定されています。
-- Experience Cloud ID サービスが設定されました
-- ECIDというデータ要素がプロパティに追加されます
+- 前の手順で作成したデータストリームを使用するように設定された AEP Web SDK 拡張機能。
+- Experience Cloud ID サービスを設定しました
+- ECID というデータ要素がプロパティに追加されます
 - オファーがレンダリングされるサイトに実装されます。
 
 
-オファーのパフォーマンスに関するレポートを有効にするには、最初の手順は、オファーが表示された時点（インプレッション）とクリックされた時点（インタラクション）をキャプチャすることです。 これらのイベントは、エンゲージメントの測定、クリックスルー率の計算、Adobe Experience Platform内でのオファーの効果の分析のための基盤を提供します。
+オファーのパフォーマンスに関するレポートを有効にするには、最初の手順として、オファーが表示された時点（インプレッション）とクリックされた時点（インタラクション）をキャプチャします。これらのイベントは、Adobe Experience Platform 内でエンゲージメントを測定し、クリックスルー率を計算し、オファーの効果を分析するための基盤となります。
 
-alloy （&quot;sendEvent&quot;）関数は、Adobe Journey Optimizer （AJO）によって返されるオファーを使用してユーザーのインタラクションを記録するために使用されます。
+alloy(&quot;sendEvent&quot;) 関数は、Adobe Journey Optimizer（AJO）から返されるオファーに対するユーザーインタラクションを記録するために使用されます。
 
-sendEvent ペイロードは、イベントタイプ（インプレッションの場合はdecisioning.propositionDisplay、クリックの場合はdecisioning.propositionInteract）、一意のイベント ID、タイムスタンプ、ユーザーID （identityMap）を含めることで、オファーのインタラクションをキャプチャします。 また、表示またはクリックされたオファー（提案）のリスト、トラッキングトークンも含まれており、正確なアトリビューションを実現します。 この構造により、Adobe Journey Optimizerでのパーソナライズされたオファーパフォーマンスのレポートと最適化が可能になります。
+sendEvent ペイロードは、イベントタイプ（インプレッションの場合は decisioning.propositionDisplay、クリックの場合は decisioning.propositionInteract）、一意のイベント ID、タイムスタンプ、ユーザー ID（identityMap）を含めることで、オファーのインタラクションをキャプチャします。また、正確なアトリビューションを確保するためのトラッキングトークンと共に、表示またはクリックされたオファー（提案）のリストも含まれます。この構造により、Adobe Journey Optimizer でのパーソナライズされたオファーのパフォーマンスのレポートと最適化が可能になります。
 
-2種類のインタラクションイベントがキャプチャされます。
+2 種類のインタラクションイベントがキャプチャされます。
 
 ## インプレッションイベント
 
-インプレッションは、オファーがページ上でレンダリングされ、ユーザーに表示されるときに発生します。 イベントは、decisioning.propositionDisplay イベントタイプを使用して追跡されます。
+インプレッションは、オファーがページ上でレンダリングされ、ユーザーに表示されるときに発生します。イベントは decisioning.propositionDisplay イベントタイプを使用してトラッキングされます。
 
 
 ```javascript
@@ -100,9 +100,9 @@ sendEvent ペイロードは、イベントタイプ（インプレッション�
         }
 ```
 
-## Offer Interaction
+## オファーインタラクション
 
-ユーザーがレンダリングされたオファー内のcall-to-action（CTA）をクリックすると、インタラクションが記録されます。 イベントは、decisioning.propositionInteract イベントタイプを使用して追跡されます。
+ユーザーがレンダリングされたオファー内のコールトゥアクション（CTA）をクリックすると、インタラクションが記録されます。decisioning.propositionInteract イベントタイプを使用してイベントをトラッキングします。
 
 ```javascript
 alloy("sendEvent", {
@@ -133,6 +133,6 @@ alloy("sendEvent", {
               })
 ```
 
-クリックやインプレッションのイベントに提案を含めることは、Adobe Journey Optimizerでの正確なオファーレポートに不可欠です。 これらの提案は、提示されたオファーを正確に表すもので、Adobe Adobeがユーザーとのやり取り（インプレッションやクリックなど）を、システムが行った具体的な意思決定に結びつけることができます。
+クリックおよびインプレッションイベントに提案を含めることは、Adobe Journey Optimizer での正確なオファーレポートに不可欠です。これらの提案は、ユーザーに提示されたオファーそのものを表しており、これによりアドビは、ユーザーインタラクション（例えば、インプレッションやクリック）をシステムによる特定の決定に関連付けることができます。
 
 提案内の各オファーには、アドビで生成される一意の ID であるトラッキングトークンが含まれます。 このトークンは、対応するクリックイベントまたはインプレッションイベントで、受信したとおりに（変更せずに）渡す必要があります。 一致するトラッキングトークンにより、アドビではユーザーアクションを正しいオファーの決定に正確に関連付けることができ、ダウンストリームレポートと AI ベースの最適化が可能になります。

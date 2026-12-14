@@ -1,6 +1,6 @@
 ---
-title: ロイヤルティへの挑戦を設定する
-description: 適切なチャレンジタイプの選択、オーディエンスとスケジュールの設定、参加ルールの定義、進捗状況の追跡と報酬の制御などにより、ロイヤルティチャレンジを設定する方法を説明します。
+title: ロイヤルティの課題の設定
+description: 適切な課題タイプの選択、オーディエンスとスケジュールの設定、参加ルールの定義、進捗状況のトラッキングや報酬付与の制御を行い、ロイヤルティの課題を設定する方法を説明します。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
 
+# ロイヤルティの課題の設定
 
-# ロイヤルティへの挑戦を設定する
-
-適切なチャレンジタイプの選択、オーディエンスとスケジュールの設定、参加ルールの定義、進捗状況の追跡と報酬の制御などにより、ロイヤルティチャレンジを設定する方法を説明します。
+適切な課題タイプの選択、オーディエンスとスケジュールの設定、参加ルールの定義、進捗状況のトラッキングや報酬付与の制御を行い、ロイヤルティの課題を設定する方法を説明します。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496472/?captions=jpn&learn=on&enablevpops)

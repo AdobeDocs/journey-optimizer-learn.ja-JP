@@ -1,6 +1,6 @@
 ---
-title: ロイヤルティ向上のためのタスクを作成
-description: 購入、支出、およびカスタムイベントアクティビティ（実施要件ルール、除外、再利用可能なタスクテンプレートなど）を使用して、ロイヤルティチャレンジタスクを作成および設定する方法について説明します。
+title: ロイヤルティの課題向けのタスクの作成
+description: 購入、支出、カスタムイベントのアクティビティを使用して、実施要件ルール、除外、再利用可能なタスクテンプレートを含むロイヤルティの課題タスクを作成および設定する方法について説明します。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 60
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '60'
+ht-degree: 100%
 ---
 
+# ロイヤルティの課題向けのタスクの作成
 
-# ロイヤルティ向上のためのタスクを作成
-
-購入、支出、およびカスタムイベントアクティビティ（実施要件ルール、除外、再利用可能なタスクテンプレートなど）を使用して、ロイヤルティチャレンジタスクを作成および設定する方法について説明します。
+購入、支出、カスタムイベントのアクティビティを使用して、実施要件ルール、除外、再利用可能なタスクテンプレートを含むロイヤルティの課題タスクを作成および設定する方法について説明します。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496443/?captions=jpn&learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
-title: 役割とユーザーインターフェイス
-description: 最初のユースケースを構築する前に、Adobe Journey Optimizerを操作する方法、ユーザーの役割を理解する方法、ワークスペースのツールと設定を見つける方法を説明します。
+title: ロールとユーザーインターフェイス
+description: 最初のユースケースを作成する前に、Adobe Journey Optimizer の操作方法、ユーザーロールの理解、ワークスペースのツールと設定を見つける方法について説明します。
 feature: Get Started, Access Management
 topic: Administration
 role: Admin, Developer, User
@@ -24,13 +24,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 71ab3fccd68cf11ccc392533220ce455e302fb66
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '74'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# 役割とユーザーインターフェイス
+# ロールとユーザーインターフェイス
 
-Adobe Journey Optimizerを操作する方法、4つの主要なユーザーロールについて理解する方法、およびロールに関連するツールと設定を見つける方法について説明します。 組織、サンドボックス、権限が、最初のユースケースを構築する前に、どのようにワークスペースを形成するのかをご確認ください。
+Adobe Journey Optimizer の操作方法、4 つの主なユーザーロールの理解、自身のロールに関連するツールと設定の見つけ方について説明します。最初のユースケースを作成する前に、組織、サンドボックス、権限がどのようにワークスペースを形成するかをご確認ください。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3508508?captions=jpn&learn=on){transcript=true}

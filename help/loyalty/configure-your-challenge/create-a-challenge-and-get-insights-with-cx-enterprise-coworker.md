@@ -1,6 +1,6 @@
 ---
-title: CX Enterprise Coworkerを利用して、ロイヤルティに関する課題を解決し、インサイトを獲得しましょう
-description: CX Enterprise Coworkerを使用して、Adobe Journey Optimizerでロイヤルティに関する課題を解決し、解決する方法を説明します。
+title: CX Enterprise Coworker を使用したロイヤルティの課題の作成とインサイトの表示
+description: Adobe Journey Optimizer で CX Enterprise Coworker を使用して、ロイヤルティの課題を作成およびローンチする方法を説明します。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -30,13 +30,13 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 6b3d2ad0ea5d8f185d6c8482e2f4f92f4bb75ded
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# CX Enterprise Coworkerを利用して、ロイヤルティに関する課題を解決し、インサイトを獲得しましょう
+# CX Enterprise Coworker を使用したロイヤルティの課題の作成とインサイトの表示
 
-CX Enterprise Coworkerなら、平易な言葉でプロンプトを入力し、ロイヤルティに関する課題を設定、解決できます。 このビデオでは、オーディエンス、報酬、スケジュールの設定、ジャーニーの設定の自動化、および課題のインサイトのレビュー方法について説明します。
+CX Enterprise Coworker で平易な言葉のプロンプトを使用して、ロイヤルティの課題を作成、設定、ローンチできます。この動画では、オーディエンス、報酬、スケジュールの設定、ジャーニー設定の自動化、および課題のインサイトの確認方法について説明します。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496539/?captions=jpn&learn=on&enablevpops)

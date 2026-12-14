@@ -1,6 +1,6 @@
 ---
-title: AJO キャンペーンの頻度キャップを有効にする
-description: Adobe Journey Optimizerの頻度キャッピングは、個々のオファーレベルで適用され、オファーインプレッションとクリックイベントの両方を取得する必要があります。 そのためには、Adobe Web SDKを使用してトラッキング decisioning.propositionDisplayおよびdecisioning.propositionInteract イベントを作成し、Adobe Experience Platformで更新されたXDM Experience Event スキーマにマッピングする必要があります。
+title: AJO キャンペーンでフリークエンシーキャップを有効にする
+description: Adobe Journey Optimizer のフリークエンシーキャップは、個々のオファーレベルで適用され、オファーインプレッションとクリックイベントの両方を取得する必要があります。そのためには、Adobe Web SDK を使用して decisioning.propositionDisplay および decisioning.propositionInteract イベントをトラッキングし、Adobe Experience Platform で更新された XDM エクスペリエンスイベントスキーマにマッピングする必要があります。
 feature: Decisioning
 role: User
 level: Beginner
@@ -24,35 +24,35 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '230'
-ht-degree: 0%
+ht-degree: 100%
 ---
-# AJO キャンペーンの頻度キャップを有効にする
+# AJO キャンペーンでフリークエンシーキャップを有効にする
 
-オファーに頻度キャップを適用するには、次の手順を実行します。
+オファーにフリークエンシーキャップを適用するには、次の手順を実行します。
 
 ## イベントスキーマの更新
 
-* 次に示すように、フィールドグループを追加して、既存のイベントスキーマを更新します
-* ![event-schema](assets/schema.png)
+* 次のようにフィールドグループを追加して、既存のイベントスキーマを更新します。
+* ![イベントスキーマ](assets/schema.png)
 
-## オファーの頻度キャップを更新します
+## オファーのフリークエンシーキャップの更新
 
 
 * ![オファー](assets/offer-capping.png)
 
 ## オファーにトラッキングトークンを追加
 
-フォールバックオファーを追加して、キャンペーンで使用される決定ポリシーを編集します
-![&#x200B; フォールバック &#x200B;](assets/fallback.png)
+フォールバックオファーを追加して、キャンペーンで使用する決定ポリシーを編集します
+![フォールバック](assets/fallback.png)
 
-トラッキングトークンとItemIDは、左側のナビゲーションの決定ポリシーアイコンをクリックし、決定ツリーをドリルダウンしてitemIDとtrackingTokenを選択することで追加できます。
+trackingToken と ItemID は、左側のナビゲーションにある決定ポリシーアイコンをクリックし、決定ツリーをドリルダウンして itemID と trackingToken を選択することで追加できます。
 
-次に示すように、アイテム IDとトラッキングトークンをオファーを含むdivに追加します
+以下に示すように、オファーを含む div にアイテム ID とトラッキングトークンを追加します
 ![id-and-tracking-token](assets/id-and-tracking-token.png)
 
-これにより、レンダリングされた各オファーにデータトラッキングトークンが含まれるようになり、正確なインプレッションとクリックイベントのトラッキングに不可欠です。
+これにより、レンダリングされた各オファーに、正確なインプレッションおよびクリックイベントのトラッキングに不可欠な data-tracking-token が確実に含まれるようになります。
 
 
 変更したキャンペーンをアクティブ化します。
@@ -60,4 +60,4 @@ ht-degree: 0%
 
 ## インプレッションおよびトラッキングイベントの送信
 
-既存のJavaScript コードを変更して、オファーのインプレッションおよびインタラクションイベントをキャプチャし、Adobe Web SDKを使用してAdobe Experience Platformに送信します。 ここで提供されている[&#x200B; サンプルコードを参照してください。](capture-impression-click-events.md)
+既存の JavaScript コードを変更して、Adobe Web SDK を使用してオファーのインプレッションおよびインタラクションイベントをキャプチャし、Adobe Experience Platform に送信します。[ここで提供されているサンプルコード](capture-impression-click-events.md)を参照してください。

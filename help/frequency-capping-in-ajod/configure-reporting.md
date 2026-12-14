@@ -1,6 +1,6 @@
 ---
 title: レポートデータソースの設定
-description: このステップでは、Adobe Experience Platformで必要なデータソースを設定し、オファーのインプレッションとクリックのインタラクションに関するレポートを有効にします。 これらのイベントのキャプチャに使用されるデータセットは、レポート機能をサポートするWeb詳細フィールドグループを含むスキーマに基づいている必要があります。
+description: このステップでは、Adobe Experience Platform で必要なデータソースを設定し、オファーのインプレッションとクリックインタラクションに関するレポートを有効にします。これらのイベントのキャプチャに使用するデータセットは、レポート機能をサポートするために、web の詳細フィールドグループを含むスキーマに基づいている必要があります。
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,15 +25,15 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '94'
-ht-degree: 0%
+ht-degree: 100%
 ---
 # レポートデータソースの設定
 
-Adobe Journey Optimizer Offer Decisioningのレポート設定を開始するには
+Adobe Journey Optimizer Offer Decisioning のレポート設定を開始するには
 
-- _&#x200B;**Journey Optimizer**&#x200B;_&#x200B;にログイン
+- _**Journey Optimizer**_ へのログイン
 
-- _&#x200B;**管理 – >設定 – > レポート ->管理 – > データセットを追加**&#x200B;_&#x200B;に移動します
-- 前のチュートリアルで生成されたオファーのインプレッションとクリックイベントを保存する&#x200B;_&#x200B;**Weather-schema-dataset**&#x200B;_&#x200B;を選択します。
+- _**管理／設定／レポート／管理／データセットを追加**_&#x200B;に移動します。
+- 前のチュートリアルで生成したオファーのインプレッションイベントとクリックイベントを格納する _**Weather-schema-dataset**_ を選択します。

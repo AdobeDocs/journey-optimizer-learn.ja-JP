@@ -1,6 +1,6 @@
 ---
 title: 報酬を設定
-description: 報酬タイプの選択、配信方法の定義、主要なマイルストーンまたはチャレンジ完了時の参加者への報酬を設定する方法について説明します。
+description: 報酬タイプを選択し、配信方法を定義して、主要なマイルストーンまたは課題完了時に参加者へ報酬を付与することで、課題の報酬を設定する方法を説明します。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 50
-ht-degree: 8%
-
+workflow-type: ht
+source-wordcount: '50'
+ht-degree: 100%
 ---
-
 
 # 報酬を設定
 
-報酬タイプの選択、配信方法の定義、主要なマイルストーンまたはチャレンジ完了時の参加者への報酬を設定する方法について説明します。
+報酬タイプを選択し、配信方法を定義して、主要なマイルストーンまたは課題完了時に参加者へ報酬を付与することで、課題の報酬を設定する方法を説明します。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496482/?captions=jpn&learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
-title: AJO Decisioningを介して配信されるAdobe Journey Optimizer（AJO）オファーに対する頻度キャッピングを実装する
-description: このチュートリアルでは、AJO Decisioningを使用して提供されるオファーに対する頻度キャッピングを有効にすることで、既存のAdobe Journey Optimizer（AJO）の実装を拡張します。 頻度の上限で使用されるインプレッションとインタラクションイベントをキャプチャする方法の概要を示します。
+title: AJO の決定機能を通じて配信される Adobe Journey Optimizer（AJO）オファーのフリークエンシーキャップの実装
+description: このチュートリアルでは、AJO Decisioning を使用して配信されるオファーのフリークエンシーキャップを有効にすることで、既存の Adobe Journey Optimizer（AJO）の実装を拡張します。フリークエンシーキャップで使用されるインプレッションおよびインタラクションイベントをキャプチャする方法の概要を説明します。
 feature: Decisioning
 role: User
 level: Beginner
@@ -24,23 +24,23 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '214'
-ht-degree: 7%
+ht-degree: 100%
 ---
-# AJO Decisioningを介して配信されるAdobe Journey Optimizer（AJO）オファーに対する頻度キャッピングを実装する
+# AJO の決定機能を通じて配信される Adobe Journey Optimizer（AJO）オファーのフリークエンシーキャップの実装
 
-このチュートリアルでは、Adobe Journey Optimizerのオファーに頻度キャッピングを適用して、ユーザーが同じオファーを表示する頻度を制御する方法を説明します。
+このチュートリアルでは、Adobe Journey Optimizer のオファーにフリークエンシーキャップを適用して、時間の経過とともにユーザーに同じオファーが表示される頻度を制御する方法を説明します。
 
-このチュートリアルでは、気象条件に基づくオファーのパーソナライズに関する[&#x200B; チュートリアル &#x200B;](https://experienceleague.adobe.com/ja/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction)に従って、AJO キャンペーンを既に設定していることを前提としています
+このチュートリアルでは、[気象条件に基づくオファーのパーソナライズに関するチュートリアル](https://experienceleague.adobe.com/ja/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction)に従って、AJO キャンペーンを既に設定していることを前提としています。
 
-decisioning.propositionDisplayおよびdecisioning.propositionInteract イベントをAdobe Web SDKを通じてキャプチャし、それらをAdobe Experience Platform（AEP）のXDM スキーマにマッピングすることで、Adobe Journey Optimizerはオファーインプレッションとインタラクションを正確に追跡でき、頻度の上限を設定してユーザーにオファーを表示する頻度を制限することができます。
+Adobe Web SDK を通じて decisioning.propositionDisplay および decisioning.propositionInteract イベントを取得し、Adobe Experience Platform（AEP）の XDM スキーマにマッピングすることで、Adobe Journey Optimizer ではオファーのインプレッションとインタラクションを正確にトラッキングでき、フリークエンシーキャップを有効にしてユーザーにオファーを表示する頻度を制限できます。
 
 ## このチュートリアルの前提条件
 
-続行する前に、Web サーフェスにオファーをアクティブに配信するDecisioningを使用して、有効なAdobe Journey Optimizer キャンペーンがあることを確認してください。
+続行する前に、web サーフェスにオファーをアクティブに配信している決定を使用した、有効な Adobe Journey Optimizer キャンペーンがあることを確認してください。
 
-このチュートリアルでは、オファー配信が既に機能していることを前提としており、頻度の上限を設定および検証することに焦点を当てています。
+このチュートリアルでは、オファー配信が既に機能していることを前提としており、フリークエンシーキャップの動作の設定と検証のみに焦点を当てています。
 
 
 

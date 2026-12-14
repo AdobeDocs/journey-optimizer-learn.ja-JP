@@ -1,8 +1,8 @@
 ---
-title: AJO キャンペーンの頻度キャップを有効にする
-description: AJO Decisioningを介して配信されるオファーのインプレッションおよびインタラクションイベントをキャプチャする方法について説明します
-user-guide-title: AJO Decisioningを介して配信されるオファーのインプレッションおよびインタラクションイベントをキャプチャします。
-user-guide-description: このチュートリアルでは、既存のAdobe Journey Optimizer（AJO）の実装を拡張します。 頻度の上限に使用されるインプレッションとインタラクションイベントをキャプチャする方法の概要を示します。
+title: AJO キャンペーンでフリークエンシーキャップを有効にする
+description: AJO の決定を通じて配信されるオファーのインプレッションおよびインタラクションイベントをキャプチャする方法について説明します。
+user-guide-title: AJO の決定を通じて配信されるオファーのインプレッションおよびインタラクションイベントをキャプチャします。
+user-guide-description: このチュートリアルでは、既存の Adobe Journey Optimizer（AJO）の実装を拡張します。フリークエンシーキャップに使用されるインプレッションおよびインタラクションイベントをキャプチャする方法の概要を説明します。
 solution: Journey Optimizer
 role: Developer
 level: Beginner
@@ -18,12 +18,12 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '74'
-ht-degree: 1%
+ht-degree: 100%
 ---
 
-# Adobe Journey Optimizer Decisioningを通じて配信されるオファーの頻度の上限を有効にします。{#frequency-capping-in-ajod}
+# Adobe Journey Optimizer の決定を通じて配信されるオファーのフリークエンシーキャップを有効にします。{#frequency-capping-in-ajod}
 
 + [はじめに](./introduction.md)
 + [キャップを有効にする](./enable-capping.md)

@@ -1,6 +1,6 @@
 ---
-title: Journey Optimizerのロイヤルティの詳細
-description: Adobe Journey Optimizer Loyaltyを使用して、AIを活用したインサイト、アダプティブなgamification、統合された顧客プロファイルにより、ロイヤルティデータをパーソナライズされたエクスペリエンスに変換し、エンゲージメントとロイヤルティの成果を促進する方法をご確認ください。
+title: Adobe Journey Optimizer Loyalty を知る
+description: Adobe Journey Optimizer Loyalty を使用して、AI を活用したインサイト、アダプティブゲーミフィケーション、統合顧客プロファイルにより、ロイヤルティデータをパーソナライズされたエクスペリエンスに変換し、エンゲージメントとロイヤルティの成果を促進する方法について説明します。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 70
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '70'
+ht-degree: 100%
 ---
 
+# Adobe Journey Optimizer Loyalty を知る
 
-# Journey Optimizerのロイヤルティの詳細
-
-Adobe Journey Optimizer Loyaltyを使用して、AIを活用したインサイト、アダプティブなgamification、統合された顧客プロファイルにより、ロイヤルティデータをパーソナライズされたエクスペリエンスに変換し、エンゲージメントとロイヤルティの成果を促進する方法をご確認ください。
+Adobe Journey Optimizer Loyalty を使用して、AI を活用したインサイト、アダプティブゲーミフィケーション、統合顧客プロファイルにより、ロイヤルティデータをパーソナライズされたエクスペリエンスに変換し、エンゲージメントとロイヤルティの成果を促進する方法について説明します。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496452/?captions=jpn&learn=on&enablevpops)
