@@ -1,6 +1,6 @@
 ---
-title: ロイヤルティチャレンジの概念について
-description: Journey Optimizer Loyaltyのコアコンセプトと用語を解説します。 ロイヤルティの課題（課題、タスク、報酬）の要因と、それらの要素がどのように組み合わさっているかを学ぶことで、次のモジュールでメンタルモデルを構築する前に、必要なメンタルモデルを構築できます。
+title: ロイヤルティの課題の概念について
+description: Adobe Journey Optimizer Loyalty のコア概念と用語について説明します。ロイヤルティの課題を構成するもの（課題、タスク、報酬）と、各要素がどのように組み合わさっているかを学ぶことで、次のモジュールで作成する前に必要なメンタルモデルを身につけることができます。
 role: Admin, User
 level: Beginner
 doc-type: Slideshow
@@ -20,14 +20,14 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '90'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# ロイヤルティチャレンジの概念について
+# ロイヤルティの課題の概念について
 
-Journey Optimizer Loyaltyのコアコンセプトと用語を解説します。 ロイヤルティに関する課題の概要と要素の組み合わせを把握したら、次のモジュールへ進む前に、必要なメンタルモデルを決定します。
+Adobe Journey Optimizer Loyalty のコア概念と用語について説明します。ロイヤルティの課題の構成要素と各要素がどのように組み合わさっているかを学ぶことで、次のモジュールで作成する前に必要なメンタルモデルを身につけることができます。
 
 >[!SLIDE](understand-loyalty-challenge-concepts)
 

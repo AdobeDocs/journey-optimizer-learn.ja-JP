@@ -1,6 +1,6 @@
 ---
-title: チャレンジレポートでチャレンジのパフォーマンスを測定する
-description: チャレンジレポートとダッシュボードを使用して、ロイヤルティプログラムの参加率、完了率、売上を測定します。
+title: 課題レポートで課題のパフォーマンスを測定
+description: 課題レポートとダッシュボードを使用して、ロイヤルティプログラムの参加状況、完了率、収益を測定します。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 6494b51da77e23e184d33e235fd612700b2a801d
-workflow-type: tm+mt
-source-wordcount: 44
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '44'
+ht-degree: 100%
 ---
 
+# 課題レポートで課題のパフォーマンスを測定
 
-# チャレンジレポートでチャレンジのパフォーマンスを測定する
+課題レポートとダッシュボードを使用して、ロイヤルティプログラムの参加状況、完了率、収益を測定します。
 
-チャレンジレポートとダッシュボードを使用して、ロイヤルティプログラムの参加率、完了率、売上を測定します。
-
->[!VIDEO](https://video.tv.adobe.com/v/3497560/?captions=jpn&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497534/?learn=on&enablevpops)

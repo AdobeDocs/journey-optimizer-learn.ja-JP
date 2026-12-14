@@ -13,7 +13,7 @@ role: User
 level: Beginner
 exl-id: dc510572-96c8-42bd-b213-e8738510bb0c
 source-git-commit: 14b446afd41cff9ab116c1d28ade02b520892852
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '54'
 ht-degree: 100%
 ---
@@ -21,4 +21,4 @@ ht-degree: 100%
 
 ジャーニーキャンバスでジャーニーを作成するための基本を理解します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3430350?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3424996?quality=12&learn=on){transcript=true}

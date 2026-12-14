@@ -1,6 +1,6 @@
 ---
 title: 課題のコンテンツカードを作成
-description: ロイヤルティに関する課題を宣伝し、参加者の進捗状況をアプリで表示するために、事前に構築されたテンプレート、画像、ボタン、アプリ設定を使用してチャレンジコンテンツカードを作成する方法について説明します。
+description: 事前定義済みのテンプレート、画像、ボタン、アプリ設定を使用して、アプリでロイヤルティの課題を促進し、参加者の進行状況を表示する課題コンテンツカードを作成する方法について説明します。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -27,15 +27,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 64
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '64'
+ht-degree: 100%
 ---
-
 
 # 課題のコンテンツカードを作成
 
-ロイヤルティに関する課題を宣伝し、参加者の進捗状況をアプリで表示するために、事前に構築されたテンプレート、画像、ボタン、アプリ設定を使用してチャレンジコンテンツカードを作成する方法について説明します。
+事前定義済みのテンプレート、画像、ボタン、アプリ設定を使用して、アプリでロイヤルティの課題を促進し、参加者の進行状況を表示する課題コンテンツカードを作成する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496530/?captions=jpn&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496529/?learn=on&enablevpops)

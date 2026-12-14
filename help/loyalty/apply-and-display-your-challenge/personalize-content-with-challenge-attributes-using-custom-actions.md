@@ -1,6 +1,6 @@
 ---
-title: カスタムアクションを使用した、チャレンジ属性によるコンテンツのパーソナライズ
-description: カスタムアクションを使用してチャレンジデータを取得し、各メンバーのチャレンジの進捗状況と報酬に基づいて、コンテンツカードとコードベースのエクスペリエンスを動的にパーソナライズする方法を説明します。
+title: カスタムアクションを使用して課題属性でコンテンツをパーソナライズ
+description: カスタムアクションを使用して課題データを取得し、各メンバーの課題の進行状況と報酬に基づいて、コンテンツカードやコードベースのエクスペリエンスを動的にパーソナライズする方法を説明します。
 role: User
 level: Experienced
 doc-type: Feature Video
@@ -32,15 +32,13 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: b812dd2c5228314771c572a184ae396aa400d524
-workflow-type: tm+mt
-source-wordcount: 76
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '76'
+ht-degree: 100%
 ---
 
+# カスタムアクションを使用して課題属性でコンテンツをパーソナライズ
 
-# カスタムアクションを使用した、チャレンジ属性によるコンテンツのパーソナライズ
+カスタムアクションを使用して課題データを取得し、各メンバーの課題の進行状況と報酬に基づいて、コンテンツカードやコードベースのエクスペリエンスを動的にパーソナライズする方法を説明します。
 
-カスタムアクションを使用してチャレンジデータを取得し、各メンバーのチャレンジの進捗状況と報酬に基づいて、コンテンツカードとコードベースのエクスペリエンスを動的にパーソナライズする方法を説明します。
-
->[!VIDEO](https://video.tv.adobe.com/v/3503385/?captions=jpn&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3503375/?learn=on&enablevpops)

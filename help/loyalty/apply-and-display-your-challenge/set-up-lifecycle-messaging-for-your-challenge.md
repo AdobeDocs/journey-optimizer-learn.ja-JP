@@ -1,6 +1,6 @@
 ---
-title: 課題にライフサイクルメッセージを設定する
-description: ロイヤルティに関する課題の各段階で、マルチチャネルメッセージを設定する方法を説明します。
+title: 課題のライフサイクルメッセージングを設定
+description: ロイヤルティの課題の各ステージでマルチチャネルメッセージングを設定する方法を説明します。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 52
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '52'
+ht-degree: 100%
 ---
 
+# 課題のライフサイクルメッセージングを設定
 
-# 課題にライフサイクルメッセージを設定する
+招待やエンゲージメントメッセージから完了および報酬の通知まで、ロイヤルティの課題の各ステージにおけるマルチチャネルメッセージングを設定する方法について説明します。
 
-招待状やエンゲージメントメッセージから完了や報酬の通知まで、ロイヤルティの課題のあらゆる段階に対してマルチチャネルメッセージを設定する方法について説明します。
-
->[!VIDEO](https://video.tv.adobe.com/v/3497456/?captions=jpn&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497455/?learn=on&enablevpops)

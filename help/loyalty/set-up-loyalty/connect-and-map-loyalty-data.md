@@ -1,6 +1,6 @@
 ---
 title: ロイヤルティデータの接続とマッピング
-description: Adobe Experience PlatformでHTTP API ソース接続とデータフローを設定し、ロイヤルティプロファイルとイベントフィールドをデータセットにマッピングする方法について説明します。
+description: Adobe Experience Platform で HTTP API ソース接続とデータフローを設定し、ロイヤルティプロファイルおよびイベントフィールドをデータセットにマッピングする方法について説明します。
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # ロイヤルティデータの接続とマッピング
 
-HTTP API接続とデータフローを作成し、受信ロイヤルティプロファイルとイベントフィールドをデータセットにマッピングする方法を説明します。
+HTTP API 接続とデータフローを作成し、受信ロイヤルティプロファイルおよびイベントフィールドをデータセットにマッピングする方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3504130/?captions=jpn&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504118/?learn=on)

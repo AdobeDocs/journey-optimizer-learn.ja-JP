@@ -1,6 +1,6 @@
 ---
-title: コードベースのエクスペリエンスチャネルを使用して、課題のコンテンツを表示する
-description: コードベースのエクスペリエンスを使用して、HTMLやJSONを使用してロイヤルティの課題をプロモーションし、課題の進捗状況を表示し、アプリ内でパーソナライズされたコンテンツを配信する方法を説明します。
+title: コードベースのエクスペリエンスチャネルを使用して、課題のコンテンツを表示
+description: コードベースのエクスペリエンスを活用し、HTML または JSON を使用してアプリ内で課題のチャレンジを促進し、チャレンジの進捗状況を表示して、パーソナライズされたコンテンツを配信する方法について説明します。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
 
+# コードベースのエクスペリエンスチャネルを使用して、課題のコンテンツを表示
 
-# コードベースのエクスペリエンスチャネルを使用して、課題のコンテンツを表示する
+コードベースのエクスペリエンスを活用し、HTML または JSON を使用してアプリ内で課題のチャレンジを促進し、チャレンジの進捗状況を表示して、パーソナライズされたコンテンツを配信する方法について説明します。
 
-コードベースのエクスペリエンスを使用して、HTMLやJSONを使用してロイヤルティの課題をプロモーションし、課題の進捗状況を表示し、アプリ内でパーソナライズされたコンテンツを配信する方法を説明します。
-
->[!VIDEO](https://video.tv.adobe.com/v/3497466/?captions=jpn&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497465/?learn=on&enablevpops)
